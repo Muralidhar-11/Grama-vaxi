@@ -1,0 +1,16 @@
+Index: package-lock.json
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/package-lock.json b/package-lock.json
+new file mode 100644
+--- /dev/null	(date 1777983099563)
++++ b/package-lock.json	(date 1777983099563)
+@@ -0,0 +1,6 @@
++{
++  "name": "GramaVaxi_Project",
++  "lockfileVersion": 3,
++  "requires": true,
++  "packages": {}
++}
